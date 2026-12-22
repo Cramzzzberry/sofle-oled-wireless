@@ -13,7 +13,7 @@ layers:
   - F10
   - F11
   - F12
-  - {t: Gui+PRINTSCREEN, h: PRINTSCREEN}
+  - {t: Gui+PRINTSCREEN, h: (PRINTSCREEN)}
   - Q
   - W
   - {t: E, h: mice}
@@ -25,7 +25,7 @@ layers:
   - O
   - P
   - DEL
-  - {t: Ctl+C, h: Ctl+X}
+  - {t: Ctl+C, h: (LC(X))}
   - {t: A, h: LGUI}
   - {t: S, h: LEFT ALT}
   - {t: D, h: LCTRL}
@@ -37,7 +37,7 @@ layers:
   - {t: L, h: RALT}
   - {t: ;, h: RIGHT GUI}
   - ''''
-  - {t: Ctl+V, h: Ctl+Sft+V}
+  - {t: Ctl+V, h: (LC(LS(V)))}
   - Z
   - X
   - C
@@ -53,7 +53,7 @@ layers:
   - ''
   - ''
   - ''
-  - ESCAPE
+  - {t: ESCAPE, h: btootz}
   - {t: TAB, h: symbol}
   - {t: SPACE, h: number}
   - {t: BACKSPACE, h: nav}
@@ -358,12 +358,12 @@ layers:
   - ''
   - ''
   - ''
-  - ''
-  - {t: ▽, type: trans}
-  - ''
-  - ''
-  - {t: ▽, type: trans}
   - {type: held}
+  - {t: ▽, type: trans}
+  - ''
+  - ''
+  - {t: ▽, type: trans}
+  - ''
   - ''
   - ''
   gaming:
